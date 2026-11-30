@@ -29,7 +29,7 @@ Except where noted, the following comes from the product profile. [(>{{wiki:hard
 
 ==== Linux ====
 
-No Linux kernel has supported these systems; a kernel loaded by aboot halts as soon as it starts. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-September.mbox#L12103|"Re: AlphaServer GS140 (8400)"]], Pasi Pirhonen, debian-alpha, 24 Sep 2003)]
+No Linux kernel has supported these systems; a kernel loaded by aboot halts as soon as it starts. [(>[[https://lists.debian.org/debian-alpha/2003/09/msg00122.html|"Re: AlphaServer GS140 (8400)"]], Pasi Pirhonen, debian-alpha, 24 Sep 2003)]
 
 ==== Known issues ====
 

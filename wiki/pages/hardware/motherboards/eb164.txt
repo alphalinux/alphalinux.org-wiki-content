@@ -37,7 +37,7 @@ wiki:hardware:motherboards:eb164:eb164-1.jpg Digital EB164
 
 ==== CPU ====
 
-The EB164 supports only the 21164 (EV5), not the 21164A (EV56). The fastest CPU used was 333 MHz; changing CPU speed also requires a clock oscillator of the matching frequency. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-January.mbox#L14246|"Re: EB164 SRM Problems - Followup"]], Jay Estabrook, debian-alpha, 30 Jan 2003)]
+The EB164 supports only the 21164 (EV5), not the 21164A (EV56). The fastest CPU used was 333 MHz; changing CPU speed also requires a clock oscillator of the matching frequency. [(>[[https://lists.debian.org/debian-alpha/2003/01/msg00152.html|"Re: EB164 SRM Problems - Followup"]], Jay Estabrook, debian-alpha, 30 Jan 2003)]
 
 ==== Cache ====
 
@@ -45,9 +45,9 @@ Both Bcache SIMM connectors must be populated. [(>{{wiki:hardware:motherboards:e
 
 ==== Firmware ====
 
-In addition to the ARC console, an SRM console is available, and it is the preferred console for Linux. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-January.mbox#L12634|"Re: EB164 SRM Problems"]], Jay Estabrook, debian-alpha, 28 Jan 2003)] Only SRM reports correctable ECC memory errors; the EBSDK PALcode used by MILO does not. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-January.mbox#L13340|"Re: EB164 SRM Problems - Followup"]], Jay Estabrook, debian-alpha, 29 Jan 2003)]
+In addition to the ARC console, an SRM console is available, and it is the preferred console for Linux. [(>[[https://lists.debian.org/debian-alpha/2003/01/msg00134.html|"Re: EB164 SRM Problems"]], Jay Estabrook, debian-alpha, 28 Jan 2003)] Only SRM reports correctable ECC memory errors; the EBSDK PALcode used by MILO does not. [(>[[https://lists.debian.org/debian-alpha/2003/01/msg00141.html|"Re: EB164 SRM Problems - Followup"]], Jay Estabrook, debian-alpha, 29 Jan 2003)]
 
-The last SRM release for the EB164 is V4.8. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-January.mbox#L13722|"Re: EB164 SRM Problems"]], Stefan Schroepfer, debian-alpha, 29 Jan 2003)] It does not support newer PCI-to-PCI bridges such as the DECchip 21154, so cards using them do not work from SRM, although they work with ARC and MILO. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-January.mbox#L12634|"Re: EB164 SRM Problems"]], Jay Estabrook, debian-alpha, 28 Jan 2003)]
+The last SRM release for the EB164 is V4.8. [(>[[https://lists.debian.org/debian-alpha/2003/01/msg00146.html|"Re: EB164 SRM Problems"]], Stefan Schroepfer, debian-alpha, 29 Jan 2003)] It does not support newer PCI-to-PCI bridges such as the DECchip 21154, so cards using them do not work from SRM, although they work with ARC and MILO. [(>[[https://lists.debian.org/debian-alpha/2003/01/msg00134.html|"Re: EB164 SRM Problems"]], Jay Estabrook, debian-alpha, 28 Jan 2003)]
 
 ==== Linux ====
 

@@ -34,7 +34,7 @@ Debian and Gentoo patch their GCC packages to enable ''-mieee'' by default. Debi
 
 === What -mieee costs ===
 
-On processors before the EV6 the cost comes from the trap barriers, and depends on how dense the floating-point work is: a 1000x1000 matrix multiplication built with ''-mcpu=ev56'' ran 3.7 times slower with ''-mieee'' on a 600 MHz 21164, which is close to the worst case. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/freebsd-alpha-mbox/1999-July.mbox#L2459|"Re: alpha/12623: strtod(3) FPE on alphaev56"]], Hidetoshi Shimokawa, freebsd-alpha, 16 Jul 1999)] A program that spends most of its time elsewhere pays proportionally less. With ''-mcpu=ev6'' or ''-mcpu=ev67'', GCC relies on the EV6's precise traps and emits no barriers, so the cost is small (see [[#trap_shadows_trapb_and_excb|Trap shadows, TRAPB and EXCB]]).
+On processors before the EV6 the cost comes from the trap barriers, and depends on how dense the floating-point work is: a 1000x1000 matrix multiplication built with ''-mcpu=ev56'' ran 3.7 times slower with ''-mieee'' on a 600 MHz 21164, which is close to the worst case. [(>[[https://marc.info/?l=freebsd-alpha&m=103030573207858|"Re: alpha/12623: strtod(3) FPE on alphaev56"]], Hidetoshi Shimokawa, freebsd-alpha, 16 Jul 1999)] A program that spends most of its time elsewhere pays proportionally less. With ''-mcpu=ev6'' or ''-mcpu=ev67'', GCC relies on the EV6's precise traps and emits no barriers, so the cost is small (see [[#trap_shadows_trapb_and_excb|Trap shadows, TRAPB and EXCB]]).
 
 ==== Denormals ====
 

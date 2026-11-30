@@ -24,7 +24,7 @@ Except where noted, the following comes from API's specification for the CS20. [
   * Onboard Ultra3 SCSI (Symbios 53c1000)
   * 1U rackmount
   * Up to 2 GiB of memory in eight DIMM slots on the DS20L [(>{{wiki:hardware:systems:alphaserver_ds20l:alphaserver_ds20l_technical_summary.pdf?linkonly|AlphaServer DS20L System Technical Summary}}, 2002, p. 5)]
-  * Two independent PCI buses, with most onboard devices on bus 0, so demanding cards perform better on the second bus [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-January.mbox#L10816|"Re: matroxfb on SMP alpha"]], Peter Petrakis, debian-alpha, 24 Jan 2003)]
+  * Two independent PCI buses, with most onboard devices on bus 0, so demanding cards perform better on the second bus [(>[[https://lists.debian.org/debian-alpha/2003/01/msg00114.html|"Re: matroxfb on SMP alpha"]], Peter Petrakis, debian-alpha, 24 Jan 2003)]
 
 ==== Firmware ====
 
@@ -42,8 +42,8 @@ The SRM console is used through the COM1 or COM2 serial port, at 9600 baud by de
 
 ==== Known issues ====
 
-  * **Power supplies:** the DS20L and CS20 power supplies are prone to failure, which shows as the front LED changing from flashing green to steady red. [(>[[https://lists.alphalinux.org/comp.sys.dec/f8370v$n07$1@chessie.cirr.com/|"API CS20 / DS20L power supply flaw"]], SDF Poster, comp.sys.dec, 23 Jul 2007)] [(>[[https://lists.alphalinux.org/comp.os.linux.alpha/20121112071113.0380e66a@Crunch/|"Re: WTD: UP1500 or UP2000+ motherboard"]], Marc Schlensog, comp.os.linux.alpha, 12 Nov 2012)] On one DS20L the replacement capacitors failed as well. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/gentoo-alpha-mbox/2019-September.mbox#L1|"[gentoo-alpha] Gentoo/Alpha is without a build machine"]], Matt Turner, gentoo-alpha, 1 Sep 2019)]
-  * **Noise:** the systems are loud. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/gentoo-alpha-mbox/2011-February.mbox#L1|"[gentoo-alpha] ABOOT problem..."]], Romuald Lobet, gentoo-alpha, 26 Feb 2011)] The DS20L is rated at a sound power level of 6.7 B, 51 dBA for bystanders, idle or operating. [(>{{wiki:hardware:systems:alphaserver_ds20l:alphaserver_ds20l_users_guide.pdf?linkonly|AlphaServer DS20L User's Guide}}, p. 1-9)]
+  * **Power supplies:** the DS20L and CS20 power supplies are prone to failure, which shows as the front LED changing from flashing green to steady red. [(>[[https://lists.alphalinux.org/comp.sys.dec/f8370v$n07$1@chessie.cirr.com/|"API CS20 / DS20L power supply flaw"]], SDF Poster, comp.sys.dec, 23 Jul 2007)] [(>[[https://lists.alphalinux.org/comp.os.linux.alpha/20121112071113.0380e66a@Crunch/|"Re: WTD: UP1500 or UP2000+ motherboard"]], Marc Schlensog, comp.os.linux.alpha, 12 Nov 2012)] On one DS20L the replacement capacitors failed as well. [(>[[https://public-inbox.gentoo.org/gentoo-alpha/CAEdQ38GQjGpJCPZkHFS261iLYfxYk2VcT660OVK=g692mOXoEw@mail.gmail.com/|"[gentoo-alpha] Gentoo/Alpha is without a build machine"]], Matt Turner, gentoo-alpha, 1 Sep 2019)]
+  * **Noise:** the systems are loud. [(>[[https://public-inbox.gentoo.org/gentoo-alpha/SNT135-w3633598B6F850B3FA4C3C9DDC0@phx.gbl/|"[gentoo-alpha] ABOOT problem..."]], Romuald Lobet, gentoo-alpha, 26 Feb 2011)] The DS20L is rated at a sound power level of 6.7 B, 51 dBA for bystanders, idle or operating. [(>{{wiki:hardware:systems:alphaserver_ds20l:alphaserver_ds20l_users_guide.pdf?linkonly|AlphaServer DS20L User's Guide}}, p. 1-9)]
   * **Power:** a DS20L typically draws 275 W. [(>{{wiki:hardware:systems:alphaserver_ds20l:alphaserver_ds20l_users_guide.pdf?linkonly|AlphaServer DS20L User's Guide}}, p. 1-5)]
 
 ==== Documentation ====

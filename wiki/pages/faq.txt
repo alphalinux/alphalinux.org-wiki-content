@@ -27,7 +27,7 @@ Yes, with an SMP kernel booted from SRM. MILO does not support multiprocessor sy
 
 === Does X work, and which graphics cards? ===
 
-ATI Radeon cards with the kernel's ''radeon'' modesetting driver are the only graphics cards known to work with current X.Org on Alpha. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2016-April.mbox#L636|"Re: Multia state of support"]], Michael Cree, debian-alpha, 3 Apr 2016)] The firmware must also be able to initialize the card; see [[hardware:other#graphics|Other Hardware: Graphics]].
+ATI Radeon cards with the kernel's ''radeon'' modesetting driver are the only graphics cards known to work with current X.Org on Alpha. [(>[[https://lists.debian.org/debian-alpha/2016/04/msg00005.html|"Re: Multia state of support"]], Michael Cree, debian-alpha, 3 Apr 2016)] The firmware must also be able to initialize the card; see [[hardware:other#graphics|Other Hardware: Graphics]].
 
 === Is there a desktop and a web browser? ===
 
@@ -53,7 +53,7 @@ Update the SRM firmware, set up a serial console, partition the disk with a BSD 
 
 === Why can't fdisk create a partition table SRM will boot? ===
 
-SRM needs a BSD disklabel, and ''fdisk'' from util-linux cannot create one. Use ''parted'' with ''mktable bsd''. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/gentoo-alpha-mbox/2024-April.mbox#L85|"Re: [gentoo-alpha] fdisk on mini-installer iso"]], Matt Turner, gentoo-alpha, 8 Apr 2024)] See [[documentation:installation#partitioning|Installation: Partitioning]].
+SRM needs a BSD disklabel, and ''fdisk'' from util-linux cannot create one. Use ''parted'' with ''mktable bsd''. [(>[[https://public-inbox.gentoo.org/gentoo-alpha/CAEdQ38Hc9_s4Xcc-d54O8Agvj8shDjNF-V584JzAFNEwuPhWzA@mail.gmail.com/|"Re: [gentoo-alpha] fdisk on mini-installer iso"]], Matt Turner, gentoo-alpha, 8 Apr 2024)] See [[documentation:installation#partitioning|Installation: Partitioning]].
 
 === Will a distribution kernel boot my DS25, ES45, or ES47? ===
 
@@ -77,7 +77,7 @@ Messages such as
 dbus-daemon(366): unaligned trap at 0000020000080bf0: 00000000f6857c0e 28 18
 </code>
 
-mean that the program read or wrote a 2, 4, or 8 byte value at an address that was not a multiple of its size. Alpha cannot do that in hardware, so the kernel traps the access, performs it in software, and logs the message. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2021-March.mbox#L470|"Bug#986009: installation-reports: document qemu workarounds and bug in newer d-i image (fwd)"]], Thorsten Glaser, debian-alpha, 27 Mar 2021)] The program keeps running and gets the right result, but each such access is far slower than an aligned one. The message gives the program name and PID, the address of the faulting instruction, the data address, the opcode, and the register.
+mean that the program read or wrote a 2, 4, or 8 byte value at an address that was not a multiple of its size. Alpha cannot do that in hardware, so the kernel traps the access, performs it in software, and logs the message. [(>[[https://lists.debian.org/debian-alpha/2021/03/msg00004.html|"Bug#986009: installation-reports: document qemu workarounds and bug in newer d-i image (fwd)"]], Thorsten Glaser, debian-alpha, 27 Mar 2021)] The program keeps running and gets the right result, but each such access is far slower than an aligned one. The message gives the program name and PID, the address of the faulting instruction, the data address, the opcode, and the register.
 
 The cause is almost always a bug in the program, typically a pointer cast from a ''char'' buffer to a wider type, and the same code is undefined behavior on every architecture. It should be reported to the program's developers. How to find the instruction and fix the code is described in [[documentation:porting:unaligned_access|Unaligned Access]].
 

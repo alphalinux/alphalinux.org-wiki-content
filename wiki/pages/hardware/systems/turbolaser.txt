@@ -32,7 +32,7 @@ The 8200 uses the upper half of the 8400's slot numbering, so its CPU and memory
 
 ==== Linux ====
 
-Linux never supported the AlphaServer 8200 and 8400. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-September.mbox#L17415|"Re: AlphaServer GS140 (8400)"]], Jay Estabrook, debian-alpha, 23 Sep 2003)] NetBSD runs on them. [(>[[https://lists.alphalinux.org/axp-list/Pine.LNX.4.04.9903101106370.23447-100000@feral-gw/|"Re: AS 8400 (was: Re: Prices for AlphaLinux systems with 4-8GB RAM"]], Matthew Jacob, axp-list, 10 Mar 1999)] [(>[[https://lists.alphalinux.org/axp-list/da316d741edc4a5a3207bc0eaadf8dd6.axp-list@archive.invalid/|"Re: AlphaServer 8400"]], Jay Estabrook, axp-list, 10 Jun 1997)]
+Linux never supported the AlphaServer 8200 and 8400. [(>[[https://lists.debian.org/debian-alpha/2003/09/msg00158.html|"Re: AlphaServer GS140 (8400)"]], Jay Estabrook, debian-alpha, 23 Sep 2003)] NetBSD runs on them. [(>[[https://lists.alphalinux.org/axp-list/Pine.LNX.4.04.9903101106370.23447-100000@feral-gw/|"Re: AS 8400 (was: Re: Prices for AlphaLinux systems with 4-8GB RAM"]], Matthew Jacob, axp-list, 10 Mar 1999)] [(>[[https://lists.alphalinux.org/axp-list/da316d741edc4a5a3207bc0eaadf8dd6.axp-list@archive.invalid/|"Re: AlphaServer 8400"]], Jay Estabrook, axp-list, 10 Jun 1997)]
 
 ==== History ====
 

@@ -16,8 +16,8 @@ The AlphaStation 600 (Alcor), AlphaStation 500 (Maverick and Bret), and Alpha XL
 
 ^ Model ^ CPU ^ Linux ^
 | AlphaStation 600 (all models) | 21164 (EV5) [(>{{wiki:hardware:systems:alphastation_600:alphastation_600_technical_reference_information.pdf?linkonly|AlphaStation 600 Series Technical Reference Information}}, p. 1-1)] | Linux 6.9 and earlier |
-| AlphaStation 500/266, 500/333 | 21164 (EV5) [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/freebsd-alpha-mbox/2000-September.mbox#L11442|"Re: what was the last patch you sent out?"]], Andrew Gallatin, freebsd-alpha, 5 Sep 2000)] [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/freebsd-alpha-mbox/gmane-2002-August.mbox#L4490|"Re: da driver problem?"]], Marcin Gryszkalis, freebsd-alpha, 9 Aug 2002)] | Linux 6.9 and earlier |
-| AlphaStation 500/400, 500/500 | 21164A (EV56) [(>[[https://lists.alphalinux.org/axp-list/12753.1109282938@www75.gmx.net/|"Install Alphacore 0.9 in text-mode ?"]], alpha-linux at gmx.net, axp-list, 24 Feb 2005)] [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2011-May.mbox#L6203|"RE: recent udev upgrade failure on alpha"]], Uwe Schindler, debian-alpha, 18 May 2011)] | Supported |
+| AlphaStation 500/266, 500/333 | 21164 (EV5) [(>[[https://marc.info/?l=freebsd-alpha&m=103030594008682|"Re: what was the last patch you sent out?"]], Andrew Gallatin, freebsd-alpha, 5 Sep 2000)] [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/freebsd-alpha-mbox/gmane-2002-August.mbox#L4490|"Re: da driver problem?"]], Marcin Gryszkalis, freebsd-alpha, 9 Aug 2002)] | Linux 6.9 and earlier |
+| AlphaStation 500/400, 500/500 | 21164A (EV56) [(>[[https://lists.alphalinux.org/axp-list/12753.1109282938@www75.gmx.net/|"Install Alphacore 0.9 in text-mode ?"]], alpha-linux at gmx.net, axp-list, 24 Feb 2005)] [(>[[https://lists.debian.org/debian-alpha/2011/05/msg00043.html|"RE: recent udev upgrade failure on alpha"]], Uwe Schindler, debian-alpha, 18 May 2011)] | Supported |
 | Alpha XL 300 | 21164 (EV5) [(>{{wiki:hardware:systems:alpha_xl:alpha_xl_systems_and_options_catalog.pdf?linkonly|Alpha XL Personal Workstation for Windows NT, Digital Systems and Options Catalog}}, September 1996, p. 1)] | Linux 6.9 and earlier |
 | Alpha XL 366, 433 | 21164A (EV56); the 21164 was made only at speeds up to 333 MHz [(>{{wiki:hardware:cpu:21164:21164_data_sheet.pdf?linkonly|Alpha 21164 Microprocessor Data Sheet}}, July 1996, p. 180)] | Untested |
 
@@ -53,7 +53,7 @@ The AlphaStation 600 (Alcor), AlphaStation 500 (Maverick and Bret), and Alpha XL
 
   * The AlphaStation 600 should be booted from the SRM console, loading the kernel with [[software:boot_loaders:aboot|aboot]] or BOOTP, rather than from the ARC console with MILO. [(>[[https://lists.alphalinux.org/axp-list/199810151731.NAA01076@linux03.hlo.dec.com/|"Re: Kernel 2.1.125 testing"]], Jay Estabrook, axp-list, 15 Oct 1998)]
   * The XLT has no official SRM console, because it was designed and sold for Windows NT only. [(>[[https://lists.alphalinux.org/axp-list/199710291636.LAA29874@linux03.amt.tay1.dec.com/|"Re: Milo booting other OSes?"]], Jay Estabrook, axp-list, 29 Oct 1997)] It can boot Linux only with MILO. [(>[[https://lists.alphalinux.org/axp-list/20041018101647.C3530@linux04.mro.cpqcorp.net/|"AC-0.9 Testing Results (was: Re: Alpha Core ISO Images)"]], Jay Estabrook, axp-list, 18 Oct 2004)]
-  * The AlphaStation 500 (Bret) is architecturally very close to the XLT, so the XLT build of MILO also works on it. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-April.mbox#L18099|"Re: AlphaStation 500 MILO problems + Voodoo questions"]], Jay Estabrook, debian-alpha, 28 Apr 2003)]
+  * The AlphaStation 500 (Bret) is architecturally very close to the XLT, so the XLT build of MILO also works on it. [(>[[https://lists.debian.org/debian-alpha/2003/04/msg00195.html|"Re: AlphaStation 500 MILO problems + Voodoo questions"]], Jay Estabrook, debian-alpha, 28 Apr 2003)]
 
 ==== Linux ====
 
@@ -83,7 +83,7 @@ The following sources conflict with each other or with the account given above. 
 
   * **AlphaStation 500 memory modules**
     * {{wiki:hardware:systems:alphastation_500:alphastation_500_user_information.pdf?linkonly|AlphaStation 500 Series User Information}}, p. 3-8: "The AlphaStation 500 Series memory sub-system has two banks of memory, which include (4 x 72) 8 byte Dual In-Line Memory Modules (DIMMs)."
-    * [[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2003-February.mbox#L2057|"Re: Alphas worth saving?"]], Jay Estabrook, debian-alpha, 5 Feb 2003: "the Maverick takes EDO SIMM memory, which is hard to find"
+    * [[https://lists.debian.org/debian-alpha/2003/02/msg00022.html|"Re: Alphas worth saving?"]], Jay Estabrook, debian-alpha, 5 Feb 2003: "the Maverick takes EDO SIMM memory, which is hard to find"
 
   * **Alpha XL 366 CPU**
     * [[https://lists.alphalinux.org/axp-list/A2C8A885AFCEF24A956E5C1B97D6EA05085423@tayexc14.americas.cpqcorp.net/|"RE: RH 7.1 on XL366 ?"]], John Jemiolo, axp-list, 4 Sep 2001: "the XL366 contains a EV5 cpu"

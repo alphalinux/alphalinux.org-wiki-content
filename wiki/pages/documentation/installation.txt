@@ -38,7 +38,7 @@ Three distributions publish current Alpha install media:
 | Debian Ports | Netinst CD snapshots, and netboot images | [[https://cdimage.debian.org/cdimage/ports/snapshots/|cdimage.debian.org/cdimage/ports/snapshots]] |
 | T2 SDE | Install ISOs, built for EV56 | [[https://dl.t2sde.org/binary/|dl.t2sde.org/binary]] |
 
-Gentoo's minimal CD boots to a shell, from which the system is installed by hand from a stage3 tarball, following the [[https://wiki.gentoo.org/wiki/Handbook:Alpha|Gentoo Handbook for Alpha]]. Debian's netinst CDs boot the Debian installer, which partitions the disk and installs aboot itself. Debian's Alpha porters recommend the CD snapshots over the separate netboot images, which see less testing. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2021-March.mbox#L366|"Re: Bug#986009: installation-reports: document qemu workarounds and bug in newer d-i image"]], John Paul Adrian Glaubitz, debian-alpha, 27 Mar 2021)] T2 SDE's ISOs boot its own installer.
+Gentoo's minimal CD boots to a shell, from which the system is installed by hand from a stage3 tarball, following the [[https://wiki.gentoo.org/wiki/Handbook:Alpha|Gentoo Handbook for Alpha]]. Debian's netinst CDs boot the Debian installer, which partitions the disk and installs aboot itself. Debian's Alpha porters recommend the CD snapshots over the separate netboot images, which see less testing. [(>[[https://lists.debian.org/debian-alpha/2021/03/msg00003.html|"Re: Bug#986009: installation-reports: document qemu workarounds and bug in newer d-i image"]], John Paul Adrian Glaubitz, debian-alpha, 27 Mar 2021)] T2 SDE's ISOs boot its own installer.
 
 The image is written to a CD-R. SRM does not boot from USB storage, so a CD drive, or a network boot, is needed. Current SRM versions boot from SCSI and IDE (ATAPI) CD drives. [(>[[https://lists.alphalinux.org/axp-list/437lx5l0w2.fsf@comnets.rwth-aachen.de/|"Re: Bootable CD ?"]], Martin Ostermann, axp-list, 9 Nov 1998)] A system without a working CD drive can boot the installer over the network; see [[software:boot_loaders:aboot#network_booting|aboot: Network booting]].
 
@@ -68,7 +68,7 @@ Kernel arguments can follow the entry number, for example to add the serial cons
 
 SRM finds aboot through a boot block in the disk's first sector, where a PC partition table would also be. The boot disk must therefore have a BSD disklabel, not an MBR or GPT partition table. [(>[[https://github.com/alphalinux/aboot/blob/master/doc/faq/SRM-HOWTO.sgml|SRM Firmware Howto]], v0.8.1, 14 Feb 2004)] Other disks in the system can use any partition table.
 
-''fdisk'' from util-linux cannot create BSD disklabels, so use ''parted''. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/gentoo-alpha-mbox/2024-April.mbox#L85|"Re: [gentoo-alpha] fdisk on mini-installer iso"]], Matt Turner, gentoo-alpha, 8 Apr 2024)] Leave free space at the start of the disk for aboot; starting the first partition at 1 MiB leaves plenty. A typical layout, with a separate ''/boot'':
+''fdisk'' from util-linux cannot create BSD disklabels, so use ''parted''. [(>[[https://public-inbox.gentoo.org/gentoo-alpha/CAEdQ38Hc9_s4Xcc-d54O8Agvj8shDjNF-V584JzAFNEwuPhWzA@mail.gmail.com/|"Re: [gentoo-alpha] fdisk on mini-installer iso"]], Matt Turner, gentoo-alpha, 8 Apr 2024)] Leave free space at the start of the disk for aboot; starting the first partition at 1 MiB leaves plenty. A typical layout, with a separate ''/boot'':
 
 <code>
 parted /dev/sda mktable bsd

@@ -56,7 +56,7 @@ The following sources conflict with each other or with the account given above. 
 
   * **833 MHz CPU**
     * {{wiki:hardware:systems:alphaserver_es40:alphaserver_es40_technical_summary.pdf?linkonly|Compaq AlphaServer ES40 Systems Technical Summary}}, pp. 1, 14, lists the 833 MHz CPU as a 21264A.
-    * [[https://github.com/alphalinux/mailing-list-archives/blob/main/netbsd-port-alpha-mbox/gmane-2004-June.mbox#L3596|"Re: ES40, ES45, etc. support?"]], Michael L. Hitch, port-alpha, 30 Jun 2004: a four-CPU 833 MHz ES40 identifies its CPUs as 21264B.
+    * [[https://mail-index.netbsd.org/port-alpha/2004/06/30/0001.html|"Re: ES40, ES45, etc. support?"]], Michael L. Hitch, port-alpha, 30 Jun 2004: a four-CPU 833 MHz ES40 identifies its CPUs as 21264B.
   * **ES40 maximum memory**
     * [[https://lists.alphalinux.org/axp-list/39BD7EDA.CEC948F4@zk3.dec.com/|"Re: In sdearch of an 8GB machine (fwd)"]], Peter Rival, axp-list, 11 Sep 2000: "an ES40 maxes out with 32GB. I believe when they first came out it was 16GB"
     * [[https://lists.alphalinux.org/axp-list/4.2.0.58.20001127145952.017356a0@pop.Pppl.GOV/|"Memory max on Compaq AlphaServer running Linux"]], Lew Randerson, axp-list, 27 Nov 2000: "2GB is the max on Compaq's Linux-Ready AlphaServer ES40"
