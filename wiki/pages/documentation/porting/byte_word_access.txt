@@ -372,7 +372,7 @@ Tsunami, Polaris and Irongate likewise. The kernel expresses the capability per 
 
 === I/O memory is not accessed as memory ===
 
-Linus Torvalds stated the rule that has been kernel policy since, on the Alpha list in 1996: [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/axp-list-mbox/1996-July.mbox#L2088|"Re: MMIO for new NCR810 driver?"]], Linus Torvalds, axp-list, 13 Jul 1996)]
+Linus Torvalds stated the rule that has been kernel policy since, on the Alpha list in 1996: [(>[[https://lists.alphalinux.org/axp-list/5eacd0cb2005c75fdf480fbcb91e0fb5.axp-list@archive.invalid/|"Re: MMIO for new NCR810 driver?"]], Linus Torvalds, axp-list, 13 Jul 1996)]
 
 <blockquote>
 You MUST NOT access IO memory any other way than read/write[bwl]().

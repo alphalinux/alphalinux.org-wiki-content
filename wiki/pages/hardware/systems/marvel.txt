@@ -27,8 +27,8 @@ Except where noted, the following comes from the ES47 and ES80 QuickSpecs. [(>{{
   * Maximums: ES47 Tower two CPUs, 16 GiB, five PCI slots; ES47 four CPUs, 32 GiB, 32 PCI slots; ES80 Model 8 eight CPUs and 64 GiB
   * Optional standard I/O drawer with 11 configurable PCI-X/PCI slots and one AGP slot, or high performance I/O drawer with eight 133 MHz PCI-X slots
   * N+1 voltage regulator modules, hot plug redundant power supplies and fans, dual AC input, ECC on memory, cache, and system data paths
-  * GS1280 systems were also sold with 1.3 GHz EV7s, [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2005-June.mbox#L5285|"ES45 outperforming GS1280 - Tru64 5.1B"]], Jonathan Williams, tru64-unix-managers, 23 Jun 2005)] and the 1150 MHz version identifies itself as "hp AlphaServer GS1280 7/1150" [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2004-March.mbox#L2375|"Bigpage Assert Failure ?"]], Hans Ekkehard Plesser, tru64-unix-managers, 5 Mar 2004)]
-  * An ES47 Model 2 becomes a Model 4 by adding a second two-processor drawer. PCI hot plug is not supported, and powering off an I/O expansion drawer crashes the operating system even when every card in it is redundant [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2005-June.mbox#L6247|"SUMMARY: ES47 hardware"]], Rob Leadbeater, tru64-unix-managers, 24 Jun 2005)] [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2006-March.mbox#L3148|"KVM switch for ES47 - II"]], Jens Kieffer-Olsen, tru64-unix-managers, 15 Mar 2006)]
+  * GS1280 systems were also sold with 1.3 GHz EV7s, [(>[[https://lists.alphalinux.org/tru64-unix-managers/CAEBJJLGMLFJJDKCGBHJKEBCCAAA.jonathw@shubertorg.com/|"ES45 outperforming GS1280 - Tru64 5.1B"]], Jonathan Williams, tru64-unix-managers, 23 Jun 2005)] and the 1150 MHz version identifies itself as "hp AlphaServer GS1280 7/1150" [(>[[https://lists.alphalinux.org/tru64-unix-managers/200403050851.35493.hans.ekkehard.plesser@nlh.no/|"Bigpage Assert Failure ?"]], Hans Ekkehard Plesser, tru64-unix-managers, 5 Mar 2004)]
+  * An ES47 Model 2 becomes a Model 4 by adding a second two-processor drawer. PCI hot plug is not supported, and powering off an I/O expansion drawer crashes the operating system even when every card in it is redundant [(>[[https://lists.alphalinux.org/tru64-unix-managers/003901c5790b$f4510a00$0100a8c0@robspc/|"SUMMARY: ES47 hardware"]], Rob Leadbeater, tru64-unix-managers, 24 Jun 2005)] [(>[[https://lists.alphalinux.org/tru64-unix-managers/D59FB42302D30E46B54AEED8F012271663AD55@EXC.dst.local/|"KVM switch for ES47 - II"]], Jens Kieffer-Olsen, tru64-unix-managers, 15 Mar 2006)]
   * A system can be split into hardware partitions as small as two processors, each with its own dedicated CPU, memory, and I/O and its own console [(>{{wiki:hardware:systems:alphaserver_es47:alphaserver_es47_es80_quickspecs.pdf?linkonly|HP AlphaServer ES47/ES80 QuickSpecs}}, July 2007, p. 6)]
 
 === Server management ===
@@ -53,8 +53,8 @@ MBM>
 ==== Firmware ====
 
   * The console is not a serial port: it is reached through the backplane manager's ''connect'' command (see [[#server_management|Server management]]), or through the USB port in a master I/O drawer, a network connection, or a local terminal [(>{{wiki:hardware:systems:alphaserver_es47:alphaserver_es47_es80_quickspecs.pdf?linkonly|HP AlphaServer ES47/ES80 QuickSpecs}}, July 2007, p. 6)]
-  * Linux therefore cannot use ''ttyS0'' as its console, and must be booted with ''console=srm'' [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/axp-list-mbox/2003-July.mbox#L2911|"Installation HPWrapper ISO for ES47, ES80, 2100A and DAC960 systems for RH-7.2."]], George France, axp-list, 11 Jul 2003)]
-  * HP gave SRM V6.4-8 as the minimum console version for the ES47; [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2006-March.mbox#L3148|"KVM switch for ES47 - II"]], Jens Kieffer-Olsen, tru64-unix-managers, 15 Mar 2006)] the final version is V7.3-1 (see [[software:firmware:srm#final_versions|Final versions]])
+  * Linux therefore cannot use ''ttyS0'' as its console, and must be booted with ''console=srm'' [(>[[https://lists.alphalinux.org/axp-list/200307111912.35082.france@handhelds.org/|"Installation HPWrapper ISO for ES47, ES80, 2100A and DAC960 systems for RH-7.2."]], George France, axp-list, 11 Jul 2003)]
+  * HP gave SRM V6.4-8 as the minimum console version for the ES47; [(>[[https://lists.alphalinux.org/tru64-unix-managers/D59FB42302D30E46B54AEED8F012271663AD55@EXC.dst.local/|"KVM switch for ES47 - II"]], Jens Kieffer-Olsen, tru64-unix-managers, 15 Mar 2006)] the final version is V7.3-1 (see [[software:firmware:srm#final_versions|Final versions]])
 
 ==== Linux ====
 
@@ -72,7 +72,7 @@ Current kernels support the Marvel systems, with ''CONFIG_ALPHA_MARVEL'' or a ge
 
 ==== History ====
 
-When Compaq announced its move to Itanium in June 2001, it said that the EV7 would require new systems and that the existing ES, DS, and GS systems had never been intended to run it. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/2001-June.mbox#L34268|"Compaq/Intel agreement... postings on this list"]], Vincent D'Antonio, tru64-unix-managers, 27 Jun 2001)]
+When Compaq announced its move to Itanium in June 2001, it said that the EV7 would require new systems and that the existing ES, DS, and GS systems had never been intended to run it. [(>[[https://lists.alphalinux.org/tru64-unix-managers/102653649622112.tru64-unix-managers.marc@archive.invalid/|"Compaq/Intel agreement... postings on this list"]], Vincent D'Antonio, tru64-unix-managers, 27 Jun 2001)]
 
 ==== Conflicting information ====
 

@@ -13,7 +13,7 @@
 ^ Linux | Supported (DS15, DS25, ES45); Untested (TS202c) |
 </WRAP>
 
-The DS15 (HyperBrick), DS25 (Granite), and ES45 (Privateer) use the Titan core logic, the successor to Tsunami. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2004-November.mbox#L1365|"Re: Sanity checking needed of Alpha subarch codenames in d-i manual"]], Jay Estabrook, debian-alpha, 8 Nov 2004)] The DS15 has an EV68 CPU and replaced the [[hardware:systems:webbrick|DS10]], largely because the Tsunami chipset had reached end of life. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/axp-list-mbox/2003-October.mbox#L8451|"Re: Blimey New Alpha Workstation"]], Jay Estabrook, axp-list, 27 Oct 2003)] The DS15 and DS25 were also sold, with graphics, as AlphaStations. [(>{{wiki:hardware:systems:alphaserver_ds15:alphaserver_ds15_quickspecs.pdf?linkonly|HP AlphaServer DS15 and HP AlphaStation DS15 QuickSpecs}}, June 2005, p. 5)] [(>{{wiki:hardware:systems:alphaserver_ds25:alphaserver_ds25_quickspecs.pdf?linkonly|HP AlphaServer/AlphaStation DS25 QuickSpecs}}, May 2007, pp. 1-2)]
+The DS15 (HyperBrick), DS25 (Granite), and ES45 (Privateer) use the Titan core logic, the successor to Tsunami. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2004-November.mbox#L1365|"Re: Sanity checking needed of Alpha subarch codenames in d-i manual"]], Jay Estabrook, debian-alpha, 8 Nov 2004)] The DS15 has an EV68 CPU and replaced the [[hardware:systems:webbrick|DS10]], largely because the Tsunami chipset had reached end of life. [(>[[https://lists.alphalinux.org/axp-list/20031027101342.B839@linux04.mro.cpqcorp.net/|"Re: Blimey New Alpha Workstation"]], Jay Estabrook, axp-list, 27 Oct 2003)] The DS15 and DS25 were also sold, with graphics, as AlphaStations. [(>{{wiki:hardware:systems:alphaserver_ds15:alphaserver_ds15_quickspecs.pdf?linkonly|HP AlphaServer DS15 and HP AlphaStation DS15 QuickSpecs}}, June 2005, p. 5)] [(>{{wiki:hardware:systems:alphaserver_ds25:alphaserver_ds25_quickspecs.pdf?linkonly|HP AlphaServer/AlphaStation DS25 QuickSpecs}}, May 2007, pp. 1-2)]
 
 ==== Specifications ====
 
@@ -25,8 +25,8 @@ The DS15A is a RoHS compliant DS15, otherwise identical and interchangeable. [(>
 
   * One 1 GHz [[wp>Alpha_21264|21264C]] with 2 MiB of onboard ECC cache, in a 3U enclosure
   * 512 MiB, 1 GiB, or 2 GiB of SDRAM, up to 4 GiB
-  * Four 64-bit PCI expansion slots on a riser card, two of them capable of 66 MHz, with no support for 5 V cards [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/axp-list-mbox/2003-October.mbox#L8940|"Re: Blimey New Alpha Workstation"]], Jay Estabrook, axp-list, 27 Oct 2003)]
-  * The Titan P-chip supports two PCI buses, or one PCI and one AGP bus; the built-in devices are on one PCI bus and the riser slots on the other [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/axp-list-mbox/2003-October.mbox#L8940|"Re: Blimey New Alpha Workstation"]], Jay Estabrook, axp-list, 27 Oct 2003)]
+  * Four 64-bit PCI expansion slots on a riser card, two of them capable of 66 MHz, with no support for 5 V cards [(>[[https://lists.alphalinux.org/axp-list/20031027144422.B11295@linux04.mro.cpqcorp.net/|"Re: Blimey New Alpha Workstation"]], Jay Estabrook, axp-list, 27 Oct 2003)]
+  * The Titan P-chip supports two PCI buses, or one PCI and one AGP bus; the built-in devices are on one PCI bus and the riser slots on the other [(>[[https://lists.alphalinux.org/axp-list/20031027144422.B11295@linux04.mro.cpqcorp.net/|"Re: Blimey New Alpha Workstation"]], Jay Estabrook, axp-list, 27 Oct 2003)]
   * Onboard dual-port Ultra160 SCSI controller (Adaptec 7899) and dual 10/100BaseT Ethernet (two Intel 82559ER) [(>{{wiki:hardware:systems:alphaserver_ds15:alphaserver_ds15_technical_summary.pdf?linkonly|HP AlphaServer DS15 System Technical Summary}}, April 2004, p. 8)]
   * Internal or front access storage cage, up to 218.4 GB or 745.6 GB
   * Two serial ports, COM1 doubling as the remote management console (RMC) port, PS/2 keyboard and mouse, DVD/CD-RW, 400 W power supply
@@ -68,8 +68,8 @@ The 33 MHz slots are 5 V and the 66 MHz slots are 3.3 V. Seven of the ten slots 
 
 Use the final SRM version, V7.3-2, on the DS15, DS25, and ES45 (see [[software:firmware:srm#final_versions|final SRM versions]]). The TS202c V6.8B firmware release carries SRM V6.8-20. [(>{{wiki:software:firmware:alphaserver_ts202c_v6.8b_firmware_release_notes.pdf?linkonly|AlphaServer TS202c V6.8B Firmware Release Notes and Update Procedures}}, September 2005, p. 6)]
 
-  * An ES45 that stops with "Bootstrap address collision, image loading aborted" needs ''set heap_expand none''; the ''console_memory_allocation old'' fix used on other systems does not work on the ES45 (reported under Tru64 UNIX). [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2002-June.mbox#L4037|"ES45 and Bootstrap address collision, image loading aborted"]], Robert Fridman, tru64-unix-managers, 5 Jun 2002)]
-  * The escape sequence from the console to the RMC on the ES45 is <key>Esc</key> <key>Esc</key> ''rmc''. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2003-January.mbox#L437|"SUMMARY: Bootprompt on ES45"]], Evert Jan van Ramselaar, tru64-unix-managers, 2 Jan 2003)] The DS15's RMC can halt the system, power cycle it, and report fan and temperature readings, but it has no network access. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2005-September.mbox#L5892|"SUMMARY: RMC for DS15 (Remote Management)"]], Aaron Siebert, tru64-unix-managers, 30 Sep 2005)]
+  * An ES45 that stops with "Bootstrap address collision, image loading aborted" needs ''set heap_expand none''; the ''console_memory_allocation old'' fix used on other systems does not work on the ES45 (reported under Tru64 UNIX). [(>[[https://lists.alphalinux.org/tru64-unix-managers/ADDAB32E-78B4-11D6-8632-00050289719C@ucalgary.ca/|"ES45 and Bootstrap address collision, image loading aborted"]], Robert Fridman, tru64-unix-managers, 5 Jun 2002)]
+  * The escape sequence from the console to the RMC on the ES45 is <key>Esc</key> <key>Esc</key> ''rmc''. [(>[[https://lists.alphalinux.org/tru64-unix-managers/53956.194.151.195.222.1041515039.squirrel@mail.vanramselaar.nl/|"SUMMARY: Bootprompt on ES45"]], Evert Jan van Ramselaar, tru64-unix-managers, 2 Jan 2003)] The DS15's RMC can halt the system, power cycle it, and report fan and temperature readings, but it has no network access. [(>[[https://lists.alphalinux.org/tru64-unix-managers/5C27B2F8693FA3458E71B4A81551253F85203E@NSTAR-MAIL1.windows.nagrastar.com/|"SUMMARY: RMC for DS15 (Remote Management)"]], Aaron Siebert, tru64-unix-managers, 30 Sep 2005)]
 
 ==== Linux ====
 
@@ -85,13 +85,13 @@ Debian has run on all three supported models. An ES45 with three 1.25 GHz CPUs, 
 
 ==== Known issues ====
 
-  * **Loose CPUs:** on early ES45s the CPU mounting could work loose in use, causing random crashes; Compaq fitted retaining sleeves and later a hardware fix. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/2002-March.mbox#L9907|"[UPDATE] ES45 troubles"]], Will Scates, tru64-unix-managers, 20 Mar 2002)]
-  * **120 V power:** some ES45 supplies are built for 200 to 240 V only: an ES45 "B" model reports every supply as failed on 120 V. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/comp-sys-dec-mbox/googlegroups-2008-April.mbox#L2183|"Re: ES45 says power supply failed"]], David Turner, comp.sys.dec, 30 Apr 2008)]
+  * **Loose CPUs:** on early ES45s the CPU mounting could work loose in use, causing random crashes; Compaq fitted retaining sleeves and later a hardware fix. [(>[[https://lists.alphalinux.org/tru64-unix-managers/102653731622808.tru64-unix-managers.marc@archive.invalid/|"[UPDATE] ES45 troubles"]], Will Scates, tru64-unix-managers, 20 Mar 2002)]
+  * **120 V power:** some ES45 supplies are built for 200 to 240 V only: an ES45 "B" model reports every supply as failed on 120 V. [(>[[https://lists.alphalinux.org/comp.sys.dec/yA_Rj.1350$_.400@bignews8.bellsouth.net/|"Re: ES45 says power supply failed"]], David Turner, comp.sys.dec, 30 Apr 2008)]
   * **Power:** an ES45 with three 1.25 GHz CPUs and 4 GiB of memory draws about 600 W. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/debian-alpha-mbox/2012-April.mbox#L4811|"Re: Alpha ES45 buildd"]], Michael Cree, debian-alpha, 30 Apr 2012)]
 
 ==== History ====
 
-The DS15 was withdrawn from sale in late 2006. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/tru64-unix-managers-mbox/gmane-2007-February.mbox#L1384|"DS15 servers"]], Iain Barker, tru64-unix-managers, 8 Feb 2007)] The DS15A remained on sale into 2007. [(>{{wiki:hardware:systems:alphaserver_ds15:alphaserver_ds15a_quickspecs.pdf?linkonly|HP AlphaServer DS15A and HP AlphaStation DS15A QuickSpecs}}, May 2007, p. 2)]
+The DS15 was withdrawn from sale in late 2006. [(>[[https://lists.alphalinux.org/tru64-unix-managers/ABD6885665C7C74DA65B21A1DB4E4A2FFD90F1@bilmail.aastra.com/|"DS15 servers"]], Iain Barker, tru64-unix-managers, 8 Feb 2007)] The DS15A remained on sale into 2007. [(>{{wiki:hardware:systems:alphaserver_ds15:alphaserver_ds15a_quickspecs.pdf?linkonly|HP AlphaServer DS15A and HP AlphaStation DS15A QuickSpecs}}, May 2007, p. 2)]
 
 ==== Conflicting information ====
 

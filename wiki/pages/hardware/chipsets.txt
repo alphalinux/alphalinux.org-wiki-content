@@ -36,7 +36,7 @@ Each MCPCIA bridge drives one 64-bit PCI bus from Rawhide's MCbus and is built f
 
 ==== 21071 and 21072 ====
 
-The 21071 and 21072 are "two configurations of a core logic chip set for the DECchip 21064 family", providing a 32-bit PCI interface, cache and memory control, and the data paths between them. Digital shipped them with the [[hardware:motherboards:eb64plus|EB64+]] evaluation kit, "an example PC mother board" that also served as the debug platform for the chips, with the aim of letting designers build uniprocessor Alpha systems "with minimal design and engineering effort". [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/biz-digital-articles-mbox/googlegroups-1994-September.mbox#L5135|"Development of Digital's PCI Chip Sets and Evaluation Kit for the DECchip 21064 Microprocessor"]], Samyojita A. Nadkarni et al., Digital Technical Journal, biz.digital.articles, 17 Sep 1994)]
+The 21071 and 21072 are "two configurations of a core logic chip set for the DECchip 21064 family", providing a 32-bit PCI interface, cache and memory control, and the data paths between them. Digital shipped them with the [[hardware:motherboards:eb64plus|EB64+]] evaluation kit, "an example PC mother board" that also served as the debug platform for the chips, with the aim of letting designers build uniprocessor Alpha systems "with minimal design and engineering effort". [(>[[https://lists.alphalinux.org/biz.digital.articles/9409180029.AA04352@raptor.pa.dec.com/|"Development of Digital's PCI Chip Sets and Evaluation Kit for the DECchip 21064 Microprocessor"]], Samyojita A. Nadkarni et al., Digital Technical Journal, biz.digital.articles, 17 Sep 1994)]
 
 ^ Document ^ Part number ^ Date ^
 | {{wiki:hardware:chipsets:21071:21071_21072_data_sheet.pdf?linkonly|DECchip 21071 and DECchip 21072 Core Logic Chipsets Data Sheet}} | EC-QAEMB-TE | January 1996 |
@@ -52,7 +52,7 @@ The 21171 (CIA) is the core logic of the [[hardware:motherboards:eb164|EB164]] a
 
 ==== 21172 ====
 
-The 21172 (CIA-2) is the core logic of the [[hardware:motherboards:pc164|AlphaPC 164]]. Although it was intended to allow byte and word access to I/O space, this never worked, so Linux uses sparse I/O addressing on it as on the 21171. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/axp-list-mbox/1998-March.mbox#L18328|"RE: Re: ev56 optimization -> illegal instruction"]], Jay Estabrook, axp-list, 14 Mar 1998)]
+The 21172 (CIA-2) is the core logic of the [[hardware:motherboards:pc164|AlphaPC 164]]. Although it was intended to allow byte and word access to I/O space, this never worked, so Linux uses sparse I/O addressing on it as on the 21171. [(>[[https://lists.alphalinux.org/axp-list/199803141702.MAA01482@alpha1.estabrook.org/|"RE: Re: ev56 optimization -> illegal instruction"]], Jay Estabrook, axp-list, 14 Mar 1998)]
 
 ^ Document ^ Part number ^ Date ^
 | {{wiki:hardware:chipsets:21172:21172_technical_reference_manual.pdf?linkonly|Digital Semiconductor 21172 Core Logic Chipset Technical Reference Manual}} | EC-QUQJA-TE | April 1996 |
@@ -69,7 +69,7 @@ Pyxis was also the first Alpha core logic on which byte and word access to I/O s
 
 ==== Polaris ====
 
-The VLSI Technology Polaris system controller is used only on the [[hardware:motherboards:pc164rx|AlphaPC 164RX]]. It supports only 32-bit PCI. [(>[[https://github.com/alphalinux/mailing-list-archives/blob/main/axp-list-mbox/2002-January.mbox#L2348|"Re: Kernel 2.4.17"]], Jay Estabrook, axp-list, 8 Jan 2002)] Linux supports it in ''core_polaris.c''. [(>[[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/alpha/kernel/core_polaris.c?h=v7.3-rc1|arch/alpha/kernel/core_polaris.c]], Linux 7.3)]
+The VLSI Technology Polaris system controller is used only on the [[hardware:motherboards:pc164rx|AlphaPC 164RX]]. It supports only 32-bit PCI. [(>[[https://lists.alphalinux.org/axp-list/20020108131724.A8589@linux04.mro.cpqcorp.net/|"Re: Kernel 2.4.17"]], Jay Estabrook, axp-list, 8 Jan 2002)] Linux supports it in ''core_polaris.c''. [(>[[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/alpha/kernel/core_polaris.c?h=v7.3-rc1|arch/alpha/kernel/core_polaris.c]], Linux 7.3)]
 
 ==== 21272 ====
 
