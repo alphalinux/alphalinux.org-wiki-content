@@ -433,8 +433,6 @@ x86 can also trap every misaligned access: with the ''EFLAGS.AC'' flag set, it d
   * [[https://www.kernel.org/doc/html/latest/core-api/unaligned-memory-access.html|''Documentation/core-api/unaligned-memory-access.rst'']], Linux kernel. It argues entirely in machine terms and does not mention undefined behavior; for that, see the ''__get_unaligned_t'' comment in ''include/vdso/unaligned.h''.
   * [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/alpha/kernel/traps.c|''arch/alpha/kernel/traps.c'']], [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/alpha/kernel/osf_sys.c|''osf_sys.c'']], [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/alpha/include/uapi/asm/sysinfo.h|''uapi/asm/sysinfo.h'']], [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/alpha/include/asm/thread_info.h|''asm/thread_info.h'']].
   * Raymond Chen, [[https://devblogs.microsoft.com/oldnewthing/20170815-00/?p=96816|"The Alpha AXP, part 7: Memory access, loading unaligned data"]] and [[https://devblogs.microsoft.com/oldnewthing/20170816-00/?p=96825|"part 8: Memory access, storing bytes and words and unaligned data"]].
-  * Richard Henderson, "Re: Unaligned traps on kernel startup", axp-list, 31 August 1998, on the compiler merging two byte loads in ''msdos_partition()'' and the ''__attribute__((packed))'' fix.
-
-See [[history:community#mailing_lists|Mailing Lists]] for archive locations.
+  * Richard Henderson, [[https://lists.alphalinux.org/axp-list/19980831121049.D9512@dot.cygnus.com/|"Re: Unaligned traps on kernel startup"]], axp-list, 31 August 1998, on the compiler merging two byte loads in ''msdos_partition()'' and the ''__attribute__((packed))'' fix.
 
 {{tag>documentation porting}}
