@@ -9,16 +9,21 @@ Work planned or under way on Alpha support in the projects below. The owner is t
 | In progress | Build with Clang | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260803-alpha-clang-v1-0-1c4ba5ba7a64@gmail.com|patches]] |
 | In progress | Register sampling in the ''perf'' tool | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20261016-alpha-perf-tools-regs-v2-1-406c9628320a@gmail.com|patch]] |
 | In progress | ''PTRACE_GETREGSET'' and ''PTRACE_SETREGSET'' support | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260403150730.490272-1-mattst88@gmail.com|patch]] |
-| In progress | SMP fixes for EV7 (Marvel) | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260530202544.59231-1-mattst88@gmail.com|patches]] |
+| In progress | Fix the SMP hang on Marvel caused by the console parking secondary CPUs | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20261213-marvel-pal-rendezvous-fix-v2-0-3d848b6ea719@gmail.com|patches]] |
+| In progress | Select ''ARCH_WANT_FRAME_POINTERS'' | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260403150247.488921-1-mattst88@gmail.com|patch]] |
 ^ GCC ^^^^
 | In progress | Switch to LRA for non-BWX | [[user:mattst88|Matt Turner]] | [[https://github.com/alphalinux/issues/issues/3|issue]] |
 | In progress | Fix test suite failures | [[user:mattst88|Matt Turner]] | |
 | In progress | AddressSanitizer support | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/gcc-patches/20261116-alpha-sanitizer-support-v2-0-73977244452d@gmail.com/|patches]] |
+| In progress | Cluster-aware loop placement pass for EV6 | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/gcc-patches/20261128-alpha-cluster-sched-v3-1-e322efee6683@gmail.com/|patch]] |
 | In progress | Define ''SYS_GETPID'' in libgo | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/gcc-patches/20260924200649.3234911-1-mattst88@gmail.com/|patch]] |
 ^ glibc ^^^^
 | In progress | Fix test suite failures | [[user:mattst88|Matt Turner]], [[user:lindholm|Magnus Lindholm]] | |
-| In progress | IFUNC and multiarch support | [[user:mattst88|Matt Turner]] | |
-| In progress | ''mem*'' and ''str*'' function optimizations | [[user:mattst88|Matt Turner]] | |
+| In progress | IFUNC and multiarch support | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/libc-alpha/20261008-gm-series1-ifunc-infra-v2-0-2c48a2c560eb@gmail.com/|patches]] |
+| In progress | ''mem*'' and ''str*'' function optimizations | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/libc-alpha/cover.1786497497.git.mattst88@gmail.com/|patches]] |
+| In progress | Stop using ''__builtin_fpclassify'' on Alpha | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/libc-alpha/20260909031143.1040998-1-mattst88@gmail.com/|patch]] |
+^ GDB ^^^^
+| In progress | Fix target descriptions without registers | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/gdb-patches/20261211-alpha-tdesc-regs-test-v1-0-ab5b7d74015d@gmail.com/|patches]] |
 ^ LLVM ^^^^
 | In progress | AddressSanitizer support in compiler-rt | [[user:mattst88|Matt Turner]] | [[https://github.com/llvm/llvm-project/pull/246210|#246210]], [[https://github.com/llvm/llvm-project/pull/246211|#246211]], [[https://github.com/llvm/llvm-project/pull/246212|#246212]], [[https://github.com/llvm/llvm-project/pull/246213|#246213]], [[https://github.com/llvm/llvm-project/pull/246214|#246214]] |
 ^ Rust ^^^^
