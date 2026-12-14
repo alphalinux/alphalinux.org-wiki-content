@@ -6,20 +6,31 @@ Work planned or under way on Alpha support in the projects below. The owner is t
 ^ Linux ^^^^
 | In progress | Profiling support for processors before the EV67 | [[user:mattst88|Matt Turner]] | |
 | Not started | vDSO support | | |
+| In progress | Build with Clang | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260803-alpha-clang-v1-0-1c4ba5ba7a64@gmail.com|patches]] |
+| In progress | Register sampling in the ''perf'' tool | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20261016-alpha-perf-tools-regs-v2-1-406c9628320a@gmail.com|patch]] |
+| In progress | ''PTRACE_GETREGSET'' and ''PTRACE_SETREGSET'' support | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260403150730.490272-1-mattst88@gmail.com|patch]] |
+| In progress | SMP fixes for EV7 (Marvel) | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260530202544.59231-1-mattst88@gmail.com|patches]] |
 ^ GCC ^^^^
 | In progress | Switch to LRA for non-BWX | [[user:mattst88|Matt Turner]] | [[https://github.com/alphalinux/issues/issues/3|issue]] |
 | In progress | Fix test suite failures | [[user:mattst88|Matt Turner]] | |
+| In progress | AddressSanitizer support | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/gcc-patches/20261116-alpha-sanitizer-support-v2-0-73977244452d@gmail.com/|patches]] |
+| In progress | Define ''SYS_GETPID'' in libgo | [[user:mattst88|Matt Turner]] | [[https://inbox.sourceware.org/gcc-patches/20260924200649.3234911-1-mattst88@gmail.com/|patch]] |
 ^ glibc ^^^^
 | In progress | Fix test suite failures | [[user:mattst88|Matt Turner]], [[user:lindholm|Magnus Lindholm]] | |
 | In progress | IFUNC and multiarch support | [[user:mattst88|Matt Turner]] | |
 | In progress | ''mem*'' and ''str*'' function optimizations | [[user:mattst88|Matt Turner]] | |
+^ LLVM ^^^^
+| In progress | AddressSanitizer support in compiler-rt | [[user:mattst88|Matt Turner]] | [[https://github.com/llvm/llvm-project/pull/246210|#246210]], [[https://github.com/llvm/llvm-project/pull/246211|#246211]], [[https://github.com/llvm/llvm-project/pull/246212|#246212]], [[https://github.com/llvm/llvm-project/pull/246213|#246213]], [[https://github.com/llvm/llvm-project/pull/246214|#246214]] |
 ^ Rust ^^^^
 | In progress | Alpha target in rustc_codegen_gcc, the GCC back end for ''rustc'' | | [[https://github.com/rust-lang/rustc_codegen_gcc/issues/742|issue #742]] |
 | In progress | Alpha target specification and standard library support in ''rustc'', for use with rustc_codegen_gcc; ''rustc'' cannot target Alpha through LLVM | | [[https://github.com/linmag7/rust_alpha_stuff|rust-alpha]]|
 ^ QEMU ^^^^
 | Not started | SRM console callbacks in qemu-palcode, so that aboot can boot a disk | | |
+| In progress | FPCR exception status fixes for IEEE-mode code | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20261209-alpha-fpcr-status-s-v5-0-84a97754bfa1@gmail.com|patches]] |
+| In progress | Honor the page table entry granularity hint | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20261008193119.1246259-1-mattst88@gmail.com|patch]] |
 ^ Other software ^^^^
 | Not started | Alpha support in libseccomp | | [[https://github.com/alphalinux/issues/issues/2|issue]] |
+| In progress | Alpha BCJ filter in xz (liblzma) | [[user:mattst88|Matt Turner]] | [[https://github.com/tukaani-project/xz/pull/246|PR]] |
 ==== Recently completed ====
 
 Completed tasks stay here until the release that includes them, and are then removed; the [[:news|News]] records them.
@@ -35,10 +46,11 @@ Completed tasks stay here until the release that includes them, and are then rem
 | Linux | ''ProfileMe'' profiling support | [[user:mattst88|Matt Turner]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
 | Linux | Contiguous allocations support (CMA) | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
 | Linux | Jump label (static key) support | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
-| GCC | Stack protector support | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/pipermail/gcc-patches/2026-August/729301.html|patch]] |
+| GCC | Stack protector support | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=554cfd2cbecb799d7b3a1f5de05487c5ffa60259|commit]] |
 | GCC | Switch to LRA for BWX | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=ac7a23c351e056596ff3e58ae9d78913476c3bf1|commit]] |
-| GCC | IFUNC support | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/pipermail/gcc-patches/2026-August/726956.html|patch]] |
-| binutils | IFUNC support | [[user:mattst88|Matt Turner]] | [[https://sourceware.org/pipermail/binutils/2026-September/151152.html|patch]] |
+| GCC | IFUNC support | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=c491043565ac1ea0003326a69cbfaf5b922eb142|commit]] |
+| glibc | Fix underflow signaling for narrowing operations | [[user:mattst88|Matt Turner]] | [[https://sourceware.org/git/?p=glibc.git;a=commit;h=76c3d4472f8f1f8dd0f6166d506373199d4cf90f|commit]] |
+| binutils | IFUNC support | [[user:mattst88|Matt Turner]] | [[https://sourceware.org/git/?p=binutils-gdb.git;a=commit;h=33ef266341c5b700520758aa7aaee83b7cbd2835|commit]] |
 | aboot | XFS support | [[user:lindholm|Magnus Lindholm]] | [[https://github.com/alphalinux/aboot/releases/tag/aboot-2.0|aboot 2.0]] |
 | aboot | ext4 support | [[user:lindholm|Magnus Lindholm]] | [[https://github.com/alphalinux/aboot/releases/tag/aboot-2.0|aboot 2.0]] |
 | aboot | Release 2.0 | [[user:mattst88|Matt Turner]] | [[https://github.com/alphalinux/aboot/releases/tag/aboot-2.0|aboot 2.0]] |
