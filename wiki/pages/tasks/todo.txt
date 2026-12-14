@@ -4,13 +4,9 @@ Work planned or under way on Alpha support in the projects below. The owner is t
 
 ^ Status ^ Task ^ Owner ^ Link ^
 ^ Linux ^^^^
-| In progress | ''ProfileMe'' profiling support | [[user:mattst88|Matt Turner]] | |
 | In progress | Profiling support for processors before the EV67 | [[user:mattst88|Matt Turner]] | |
 | Not started | vDSO support | | |
-| In progress | Contiguous allocations support (CMA) |[[user:lindholm|Magnus Lindholm]] | [[https://lore.kernel.org/linux-alpha/20260219205514.4434-1-linmag7@gmail.com/|lore link]]|
-| In progress | Jump label (static key) support |[[user:lindholm|Magnus Lindholm]] | [[https://lore.kernel.org/linux-alpha/20260225110548.31431-1-linmag7@gmail.com/|lore link]]|
 ^ GCC ^^^^
-| In progress | Switch to LRA for BWX | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/pipermail/gcc-patches/2026-July/724654.html|patch]], [[https://github.com/alphalinux/issues/issues/3|issue]] |
 | In progress | Switch to LRA for non-BWX | [[user:mattst88|Matt Turner]] | [[https://github.com/alphalinux/issues/issues/3|issue]] |
 | In progress | Fix test suite failures | [[user:mattst88|Matt Turner]] | |
 ^ glibc ^^^^
@@ -37,7 +33,11 @@ Completed tasks stay here until the release that includes them, and are then rem
 | Linux | Fix stale TLB translations breaking copy-on-write and writeback | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c0db730bf05eb3c10c1fae64b19f6913dce129fc|Linux 7.4]] |
 | Linux | Load the MMU context on a direct mm switch | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9b8be19d5dc9525a408942e2e8012873199e7455|Linux 7.4]] |
 | Linux | Machine check handler for tsunami | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2c8792df90e565d5a280549f37f5c5563f76ebe3|Linux 7.4]] |
+| Linux | ''ProfileMe'' profiling support | [[user:mattst88|Matt Turner]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
+| Linux | Contiguous allocations support (CMA) | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
+| Linux | Jump label (static key) support | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
 | GCC | Stack protector support | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/pipermail/gcc-patches/2026-August/729301.html|patch]] |
+| GCC | Switch to LRA for BWX | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=ac7a23c351e056596ff3e58ae9d78913476c3bf1|commit]] |
 | GCC | IFUNC support | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/pipermail/gcc-patches/2026-August/726956.html|patch]] |
 | binutils | IFUNC support | [[user:mattst88|Matt Turner]] | [[https://sourceware.org/pipermail/binutils/2026-September/151152.html|patch]] |
 | aboot | XFS support | [[user:lindholm|Magnus Lindholm]] | [[https://github.com/alphalinux/aboot/releases/tag/aboot-2.0|aboot 2.0]] |

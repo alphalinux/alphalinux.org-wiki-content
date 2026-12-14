@@ -38,7 +38,7 @@ Anyone who can test a current kernel on a system marked "Untested" is asked to r
 | QEMU | Mainline, system and user-mode emulation | Richard Henderson [(>[[https://gitlab.com/qemu-project/qemu/-/blob/v11.1.0/MAINTAINERS|MAINTAINERS]], QEMU 11.1.0)] |
 | [[software:boot_loaders:aboot|aboot]] | Version 2.0, September 2026 | [[user:mattst88|Matt Turner]] |
 
-The main risk to the port is in GCC: its Alpha back end must move to the LRA register allocator to stay in GCC once the old reload pass is removed, and that work is under way. [(>[[https://github.com/alphalinux/issues/issues/3|"GCC alpha backend needs to be switched to LRA"]], alphalinux/issues #3)] Other recent work, such as SECCOMP support in Linux 7.1 and stack protector and IFUNC support in GCC and binutils, is listed in the [[:start#news|News]].
+The main risk to the port is in GCC: its Alpha back end must move to the LRA register allocator to stay in GCC once the old reload pass is removed. GCC's development branch uses LRA by default for CPUs with the BWX extension (EV56 and later) since November 2026, [(>[[https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=ac7a23c351e056596ff3e58ae9d78913476c3bf1|"alpha: add -mlra and enable LRA by default on BWX targets"]], GCC)] but earlier CPUs still use reload. [(>[[https://github.com/alphalinux/issues/issues/3|"GCC alpha backend needs to be switched to LRA"]], alphalinux/issues #3)] Other recent work, such as SECCOMP support in Linux 7.1 and stack protector and IFUNC support in GCC and binutils, is listed in the [[:start#news|News]].
 
 ==== Distributions ====
 
