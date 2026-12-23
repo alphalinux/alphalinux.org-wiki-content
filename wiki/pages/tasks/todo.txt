@@ -9,7 +9,6 @@ Work planned or under way on Alpha support in the projects below. The owner is t
 | In progress | Build with Clang | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260803-alpha-clang-v1-0-1c4ba5ba7a64@gmail.com|patches]] |
 | In progress | Register sampling in the ''perf'' tool | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20261016-alpha-perf-tools-regs-v2-1-406c9628320a@gmail.com|patch]] |
 | In progress | ''PTRACE_GETREGSET'' and ''PTRACE_SETREGSET'' support | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260403150730.490272-1-mattst88@gmail.com|patch]] |
-| In progress | Fix the SMP hang on Marvel caused by the console parking secondary CPUs | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20261213-marvel-pal-rendezvous-fix-v2-0-3d848b6ea719@gmail.com|patches]] |
 | In progress | Select ''ARCH_WANT_FRAME_POINTERS'' | [[user:mattst88|Matt Turner]] | [[https://lore.kernel.org/r/20260403150247.488921-1-mattst88@gmail.com|patch]] |
 ^ GCC ^^^^
 | In progress | Switch to LRA for non-BWX | [[user:mattst88|Matt Turner]] | [[https://github.com/alphalinux/issues/issues/3|issue]] |
@@ -48,9 +47,10 @@ Completed tasks stay here until the release that includes them, and are then rem
 | Linux | Fix stale TLB translations breaking copy-on-write and writeback | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c0db730bf05eb3c10c1fae64b19f6913dce129fc|Linux 7.4]] |
 | Linux | Load the MMU context on a direct mm switch | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9b8be19d5dc9525a408942e2e8012873199e7455|Linux 7.4]] |
 | Linux | Machine check handler for tsunami | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2c8792df90e565d5a280549f37f5c5563f76ebe3|Linux 7.4]] |
-| Linux | ''ProfileMe'' profiling support | [[user:mattst88|Matt Turner]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
-| Linux | Contiguous allocations support (CMA) | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
-| Linux | Jump label (static key) support | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/lindholm/alpha.git/log/?h=for-next|queued for Linux 7.5]] |
+| Linux | ''ProfileMe'' profiling support | [[user:mattst88|Matt Turner]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5274cc93efe31ce37fcb7e7dd43ca6573a18eb78|Linux 7.5]] |
+| Linux | Contiguous allocations support (CMA) | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=995ba4c89dd73910a175208c98e201d5c55c3589|Linux 7.5]] |
+| Linux | Jump label (static key) support | [[user:lindholm|Magnus Lindholm]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cbaf53e2f543a742679b6d15d0d05e7e3f81e545|Linux 7.5]] |
+| Linux | Fix the SMP hang on Marvel caused by the console parking secondary CPUs | [[user:mattst88|Matt Turner]] | [[https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a254fcf134965ec4ecd080e39b7a7faf1979ddc0|Linux 7.5]] |
 | GCC | Stack protector support | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=554cfd2cbecb799d7b3a1f5de05487c5ffa60259|commit]] |
 | GCC | Switch to LRA for BWX | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=ac7a23c351e056596ff3e58ae9d78913476c3bf1|commit]] |
 | GCC | IFUNC support | [[user:mattst88|Matt Turner]] | [[https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=c491043565ac1ea0003326a69cbfaf5b922eb142|commit]] |
