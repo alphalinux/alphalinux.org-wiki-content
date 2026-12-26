@@ -92,6 +92,7 @@ The following sources conflict with each other or with the account given above. 
 | {{wiki:hardware:systems:alphaserver_es47:alphaserver_es47_es80_gs1280_io_drawer_upgrade.pdf?linkonly|HP AlphaServer ES47/ES80/GS1280 I/O Drawer Upgrade}} | EK-EGIOD-UP.B01 | September 2003 |
 | {{wiki:hardware:systems:alphaserver_es47:alphaserver_es47_es80_gs1280_cli_reference.pdf?linkonly|AlphaServer ES47/ES80/GS1280 Server Management Command Line Interface Reference, Version 3.0}} | | October 2003 |
 | {{wiki:hardware:systems:alphaserver_es47:alphaserver_es47_upgrade.pdf?linkonly|HP AlphaServer ES47 Upgrade}} | EK-ES470-UP.C01 | June 2004 |
+| {{wiki:hardware:systems:alphaserver_gs1280:alphaserver_gs1280_upgrades.pdf?linkonly|HP AlphaServer GS1280 Upgrades}} | EK-GS128-UP.D01 | November 2005 |
 | {{wiki:software:firmware:alphaserver_es47_es80_gs1280_srm_console_reference.pdf?linkonly|AlphaServer ES47/ES80/GS1280 Server Management SRM Console Reference, Version 1.0}} | | December 2002 |
 | {{wiki:hardware:systems:alphaserver_es47:alphaserver_management_release_notes_v5.2.0.pdf?linkonly|HP AlphaServer Management Release Notes V5.2.0}} | | August 2006 |
 | {{wiki:hardware:systems:alphaserver_es47:us6973517_partition_formation_patent.pdf?linkonly|US Patent 6,973,517, Partition Formation Using Microprocessors in a Multiprocessor Computer System}} | | December 2005 |
